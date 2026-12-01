@@ -132,6 +132,7 @@ Master GWL job
 
 This approach is particularly intended for microstructures containing large arrays of repeated features, where explicit representation of every feature as STL triangles can create unnecessary computational and memory overhead.
 
+Disclaimer
 
 TinyWiny Nano is an independent open-source project and is not affiliated with, endorsed by, or maintained by Nanoscribe GmbH.
 
