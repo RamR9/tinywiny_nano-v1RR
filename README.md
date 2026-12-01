@@ -21,6 +21,18 @@ TinyWiny independent GWL print job
 
 Example of an independently generated GWL print job. Large structures can be separated into multiple jobs while preserving the intended overall microstructure geometry.
 
+Getting Started
+Basic workflow
+Run the TinyWiny parametric microstructure generator.
+Define the substrate, support/scaffold, micropillars, perimeter wall and other required geometry.
+Calculate and preview the structure.
+Export the parametric design as a .twbuild file.
+Open the .twbuild file with the TinyWiny slicer.
+Configure slicing, writing cells, toolpaths, laser parameters and multiprocessing.
+Export the GWL/DeScribe job.
+Open and verify the generated GWL job in DeScribe before machine use.
+Important: Always verify generated GWL files and writing parameters in DeScribe before using them for an actual Nanoscribe writing process.
+
 Why TinyWiny?
 TinyWiny was developed to address practical limitations encountered when designing and preparing large, highly repetitive microstructures using a conventional CAD → STL → DeScribe workflow.
 
