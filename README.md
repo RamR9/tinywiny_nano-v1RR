@@ -131,3 +131,15 @@ Multiple GWL files / jobs
 Master GWL job
 
 This approach is particularly intended for microstructures containing large arrays of repeated features, where explicit representation of every feature as STL triangles can create unnecessary computational and memory overhead.
+
+
+TinyWiny Nano is an independent open-source project and is not affiliated with, endorsed by, or maintained by Nanoscribe GmbH.
+
+Nanoscribe and DeScribe are referenced solely to describe compatibility and the intended two-photon polymerization (2PP) / GWL workflow.
+
+Users are responsible for verifying all generated GWL files, writing parameters, stage movements, stitching settings, and machine-specific parameters before use on fabrication equipment.
+
+License
+TinyWiny Nano is released under the MIT License.
+
+Copyright (c) 2026 Rami Rouhana
