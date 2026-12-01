@@ -1,3 +1,26 @@
+TinyWiny Workflow
+TinyWiny provides a parametric design-to-GWL workflow for large and repetitive microstructures intended for two-photon polymerization (2PP).
+
+1. Parametric microstructure generation
+TinyWiny parametric microstructure generator
+
+Example parametric array containing 641 micropillars. TinyWiny can export the design directly as .twbuild for subsequent slicing, while STL export remains available when required.
+
+2. Direct .twbuild slicing
+TinyWiny direct parametric slicer
+
+TinyWiny reconstructs the parametric geometry directly from .twbuild and divides the structure into independent XY/Z writing cells. Writing-block geometry, overlap, toolpaths, writing parameters and multiprocessing can be configured by the user.
+
+3. Master GWL job generation
+TinyWiny master GWL job in DeScribe
+
+Example master GWL job opened for verification in DeScribe. Independently generated writing cells are assembled using stage positioning and GWL includes.
+
+4. Independent print jobs
+TinyWiny independent GWL print job
+
+Example of an independently generated GWL print job. Large structures can be separated into multiple jobs while preserving the intended overall microstructure geometry.
+
 Why TinyWiny?
 TinyWiny was developed to address practical limitations encountered when designing and preparing large, highly repetitive microstructures using a conventional CAD → STL → DeScribe workflow.
 
