@@ -22,7 +22,24 @@ TinyWiny independent GWL print job
 Example of an independently generated GWL print job. Large structures can be separated into multiple jobs while preserving the intended overall microstructure geometry.
 
 Getting Started
+
+Requirements
+Python 3.15.0 (tested)
+Tkinter
+No third-party Python packages are currently required.
+TinyWiny currently uses only modules included with the Python standard library.
+Running TinyWiny
+Parametric CAD / .twbuild generator:
+
+python tinywiny_nano-v1RR.py
+
+GWL slicer:
+
+python tw-Slice-v1RR.py
+
+
 Basic workflow
+
 Run the TinyWiny parametric microstructure generator.
 Define the substrate, support/scaffold, micropillars, perimeter wall and other required geometry.
 Calculate and preview the structure.
