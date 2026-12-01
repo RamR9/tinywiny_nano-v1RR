@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use TinyWiny Nano in your research, please cite this software."
+title: "TinyWiny Nano"
+type: software
+authors:
+  - family-names: "Rouhana"
+    given-names: "Rami"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: "MIT"
