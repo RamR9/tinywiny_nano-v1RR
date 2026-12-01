@@ -1,5 +1,7 @@
 # TinyWiny NanoRR
 
+[![DOI](https://zenodo.org/badge/github/1479260567.svg)](https://doi.org/10.5281/zenodo.24718785)
+
 ### Parametric CAD and direct GWL slicing for two-photon polymerization (2PP)
 
 **Version 1.0.0 · Python · MIT License**
